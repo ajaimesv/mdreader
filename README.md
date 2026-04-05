@@ -28,3 +28,13 @@ Usage: build/mdreader <book.md>
 Arguments:
   <book.md>  Input Markdown file path (optional YAML front matter supported)
 ```
+
+## Acknowledgments
+
+This project makes use of the following excellent open-source libraries:
+
+* [fkYAML](https://github.com/fktn-k/fkYAML) – A fast and easy-to-use YAML library for C++. Licensed under the **MIT License**.
+* [pugixml](https://github.com/zeux/pugixml) – A light-weight, simple and fast XML parser for C++ with XPath support. Licensed under the **MIT License**.
+
+We are grateful to the maintainers and contributors of these projects for their invaluable work.
+
